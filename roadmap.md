@@ -1,0 +1,5 @@
+- [ ] Build the Komdigi staff room-booking dashboard and responsive calendar UI.
+- [ ] Add persistent room and booking data with access controls and overlap prevention.
+- [ ] Add staff account access after the profile-data choice is confirmed.
+- [ ] Verify desktop/mobile rendering, booking flow, tests, and current build diagnostics.
+- [x] Define the Komdigi color and type system, and add booking-overlap tests.

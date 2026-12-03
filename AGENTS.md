@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep the Komdigi booking experience at `/` as a calendar-first workspace; booking ownership and same-room time conflicts must be enforced by database policies and constraints because browser code is not trusted.
